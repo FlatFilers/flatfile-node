@@ -9,6 +9,10 @@ The Flatfile Node.js library provides convenient access to the Flatfile API from
 
 API reference documentation is available [here](https://reference.flatfile.com).
 
+## Requirements
+
+`@flatfile/api` requires **Node.js 18+** or another runtime with a native `fetch` implementation (browsers, Deno, Bun, Cloudflare Workers, edge runtimes). The `node-fetch` dependency was removed because it is affected by CVE-2026-146588 (credential exposure via cross-port redirects, with no patched release available); environments without a global `fetch` now fail fast with a clear error.
+
 ## Installation
 
 ```
