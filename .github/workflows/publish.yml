@@ -11,6 +11,7 @@ permissions:
 jobs:
   publish:
     if: startsWith(github.ref, 'refs/tags/v')
+    environment: npm-publish
     runs-on: ubuntu-latest
 
     steps:
